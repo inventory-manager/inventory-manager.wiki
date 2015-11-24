@@ -1,0 +1,1 @@
+![ERM](https://raw.githubusercontent.com/wiki/inventory-manager/inventory-manager/ERM.png)
