@@ -28,7 +28,7 @@ $ gulp serve:dist
 ```
 $ cp /pfad/zum/backend /pfad/zum/documentroot/
 $ cp /pfad/zum/fronted/dist /pfad/zum/documentroot/web
-`` 
+```
 
 # Konfiguration des Webservers
 
